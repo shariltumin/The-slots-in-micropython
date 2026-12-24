@@ -4,6 +4,7 @@
 import test_slots_basic
 import test_slots_descriptor
 import test_slots_inheritance
+import test_slots_deep_inheritance
 import test_slots_special
 import test_slots_errors
 
